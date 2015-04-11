@@ -7,7 +7,6 @@
 
     fetch webrtc
     src/chromium/src/build/install-build-deps.sh --arm
-    src/chromium/src/chrome/installer/linux/sysroot_scripts/install-debian.wheezy.sysroot.py --arch=arm
     gclient runhook
     ninja -C src/$GYP_GENERATOR_OUTPUT/out/Release
 
