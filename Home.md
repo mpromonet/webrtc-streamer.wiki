@@ -1,6 +1,6 @@
 == Build WebRTC for Raspberry ==
 
-    export GYP_DEFINES="OS=android target_arch=arm arm_float_abi=hard clang=0"
+    export GYP_DEFINES="target_arch=arm arm_float_abi=hard clang=0 include_tests=0 sysroot=/"
     export GYP_GENERATOR_OUTPUT='arm'
     export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64/
 
