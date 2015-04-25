@@ -12,9 +12,9 @@
 
 == Build WebRTC for Raspberry (native) ==
 
-   sudo apt-get install gsutil
-   export GYP_DEFINES="clang=0" 
-   export DEPOT_TOOLS_UPDATE=0
-   fetch --no-history webrtc
+    sudo apt-get install gsutil
+    export GYP_DEFINES="clang=0" 
+    export DEPOT_TOOLS_UPDATE=0
+    fetch --no-history webrtc
 
 
