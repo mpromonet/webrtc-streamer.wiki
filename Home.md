@@ -10,7 +10,6 @@
         PKGLIST+=("main/p/pulseaudio/libpulse-dev_2.0-6.1_armhf.deb")
         PKGLIST+=("main/n/nspr/libnspr4_4.9.2-1+deb7u2_armhf.deb")
         PKGLIST+=("main/n/nss/libnss3_3.14.5-1+deb7u4_armhf.deb")
-        # because use_udev=0 doesnot remove the dependency
         PKGLIST+=("main/u/udev/libudev-dev_175-7.2_armhf.deb")
         # because use_x11=0 doesnot remove the dependency
         PKGLIST+=("main/libx/libx11/libx11-dev_1.5.0-1+deb7u2_armhf.deb")
@@ -42,11 +41,11 @@
         cd
         mkdir webrtc
         cd webrtc
-        export GYP_DEFINES="target_arch=arm arm_float_abi=hard clang=0 include_tests=0 use_x11=0 use_system_expat=0 os_bsd=1 use_udev=0 sysroot="
+        export GYP_DEFINES="target_arch=arm arm_float_abi=hard clang=0 include_tests=0 use_x11=0 use_system_expat=0 os_bsd=1 sysroot="
         export GYP_GENERATOR_OUTPUT='arm'
         export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64/
 
-        fetch webrtc
+        fetch --no-history webrtc
         src/chromium/src/build/install-build-deps.sh --arm
         gclient runhook
         ninja -C src/$GYP_GENERATOR_OUTPUT/out/Release
