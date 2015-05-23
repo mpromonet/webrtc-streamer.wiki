@@ -18,6 +18,7 @@
         PKGLIST+=("main/x/x11proto-xext/x11proto-xext-dev_7.2.1-1_all.deb")
         PKGLIST+=("main/libx/libxext/libxext-dev_1.3.1-2+deb7u1_armhf.deb")
         PKGLIST+=("main/libx/libx11/libx11-6_1.5.0-1+deb7u2_armhf.deb")
+        PKGLIST+=("main/libx/libxext/libxext6_1.3.1-2+deb7u1_armhf.deb")
         PKGLIST+=("main/libx/libxcb/libxcb1_1.8.1-2+deb7u1_armhf.deb")
         PKGLIST+=("main/libx/libxau/libxau6_1.0.7-1_armhf.deb")
         PKGLIST+=("main/libx/libxdmcp/libxdmcp6_1.1.1-1_armhf.deb" )
