@@ -1,4 +1,3 @@
-== Build WebRTC for Raspberry (cross-compile) ==
 
  * Install Toolchain : 
 
