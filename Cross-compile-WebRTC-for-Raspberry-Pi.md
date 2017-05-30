@@ -11,12 +11,17 @@
 
  * Download WebRTC : 
 
+        export GYP_CROSSCOMPILE=1
         export GYP_DEFINES="target_arch=arm arm_float_abi=hard"
         fetch --no-history webrtc
 
+If it failed, run `gclient sync`
+
  * Build : 
 
+        pushd src 
         gn gen arm/out/Release --args='is_debug=false rtc_use_h264=true ffmpeg_branding="Chrome" rtc_include_tests=false is_clang=false target_cpu="arm" treat_warnings_as_errors=false'
-        ninja -C src/arm/out/Release
+        ninja -C arm/out/Release
+        popd
 
 
