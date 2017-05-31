@@ -11,8 +11,7 @@
 
  * Download WebRTC : 
 
-        export GYP_CROSSCOMPILE=1
-        export GYP_DEFINES="target_arch=arm arm_float_abi=hard"
+        export GYP_DEFINES="target_arch=arm"
         fetch --no-history webrtc
 
 If it failed, run `gclient sync`
