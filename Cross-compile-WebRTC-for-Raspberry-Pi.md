@@ -15,7 +15,6 @@
         src/build/linux/sysroot_scripts/install-sysroot.py --arch=arm
         sed -i -e "s|const auto iter = FindSourceInList(audio_source, &audio_source_list_);|const auto iter = std::find_if(audio_source_list_.begin(), audio_source_list_.end(), [audio_source](const std::unique_ptr<AudioMixerImpl::SourceStatus> \&p) { return p->audio_source == audio_source; });|" src/modules/audio_mixer/audio_mixer_impl.cc
 
-If it failed, run `gclient sync`
 
  * Build : 
 
