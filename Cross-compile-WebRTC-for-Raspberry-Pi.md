@@ -4,7 +4,7 @@
         sudo git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git /opt/depot_tools
         echo "export PATH=/opt/depot_tools:\$PATH" | sudo tee /etc/profile.d/depot_tools.sh
 
-        wget -qO- https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%209.2.0/Raspberry%20Pi%202%2C%203/cross-gcc-9.2.0-pi_2-3.tar.gz  | sudo tar xz -C /opt 
+        wget -qO- https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%209.3.0/Raspberry%20Pi%202%2C%203/cross-gcc-9.3.0-pi_2-3.tar.gz  | sudo tar xz -C /opt 
         echo "export PATH=$(ls -d /opt/cross-pi-gcc-*/bin):\$PATH" | sudo tee /etc/profile.d/arm_tools.sh
 
         source /etc/profile
